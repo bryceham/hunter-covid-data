@@ -1,0 +1,91 @@
+{% extends "frlsim/base.html" %}
+
+{% block head %}
+<title>Vaccination | Hunter COVID-19 Data</title>
+<meta property="og:title" content="Vaccination | Hunter COVID-19 Data"/>
+<meta property="og:url" content="https://covid.bryce.eco/vaccination/"/>
+{% endblock %}
+
+{% block hero %}
+{% endblock %}
+
+{% block content %}
+<div class="ui breadcrumb" style="margin-top:3em;">
+  <a class="section" href="/">Home</a>
+  <i class="right angle icon divider"></i>
+  <div class="active section">Vaccination</div>
+</div>
+
+<h1>Vaccination</h1>
+<p><i>Last updated: Monday 6 September, 2021 at 18:30</i></p>
+<p><i>Hunter Valley vaccination data is only released weekly.</i></p>
+
+<h3>By LGA</h3>
+<table class="ui striped compact celled unstackable table">
+  <thead>
+    <tr>
+        <th>LGA</th>
+        <th>Population 15+</th>
+        <th>First dose %</th>
+        <th>Second dose %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>167,047</td>
+      <td>68.4%</td>
+      <td>39.1%</td>
+    </tr>
+    <tr>
+      <td>Newcastle</td>
+      <td>137,452</td>
+      <td>65.0%</td>
+      <td>37.9%</td>
+    </tr>
+    <tr>
+      <td>Maitland</td>
+      <td>66,688</td>
+      <td>63.9%</td>
+      <td>34.1%</td>
+    </tr>
+    <tr>
+      <td>Port Stephens</td>
+      <td>60,306</td>
+      <td>70.2%</td>
+      <td>40.6%</td>
+    </tr>
+    <tr>
+      <td>Cessnock</td>
+      <td>47,375</td>
+      <td>57.5%</td>
+      <td>27.7%</td>
+    </tr>
+    <tr>
+      <td>Singleton</td>
+      <td>18,334</td>
+      <td>60.8%</td>
+      <td>29.6%</td>
+    </tr>   
+    <tr>
+      <td>Muswellbrook</td>
+      <td>12,673</td>
+      <td>53.9%</td>
+      <td>25.6%</td>
+    </tr>
+    <tr>
+      <td>Upper Hunter Shire</td>
+      <td>11,302</td>
+      <td>69.1%</td>
+      <td>38.9%</td>
+    </tr>
+    <tr>
+      <td>Dungog</td>
+      <td>7,623</td>
+      <td>68.4%</td>
+      <td>38.7%</td>
+    </tr> 
+  </tbody>
+</table>
+{% endblock %}
+

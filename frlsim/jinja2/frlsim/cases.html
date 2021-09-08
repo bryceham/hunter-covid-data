@@ -1,0 +1,119 @@
+{% extends "frlsim/base.html" %}
+
+{% block head %}
+<title>Cases | Hunter COVID-19 Data</title>
+<meta property="og:title" content="Cases | Hunter COVID-19 Data"/>
+<meta property="og:url" content="https://covid.bryce.eco/cases/"/>
+{% endblock %}
+
+{% block hero %}
+{% endblock %}
+
+{% block content %}
+<div class="ui breadcrumb" style="margin-top:3em;">
+  <a class="section" href="/">Home</a>
+  <i class="right angle icon divider"></i>
+  <div class="active section">Cases</div>
+</div>
+
+<h1>Cases</h1>
+<p><i>Last updated: Tuesday 7 September, 2021 at 11:15</i></p>
+
+<div class="flourish-embed flourish-chart" data-src="visualisation/7198179"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+<h3>7 September</h3>
+<table class="ui striped compact celled unstackable table">
+  <thead>
+    <tr><th>LGA</th>
+    <th>Suburb</th>
+    <th>In community?</th>
+    <th>Link</th>
+  </tr></thead>
+  <tbody>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>Hillsborough</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Household contact</td>
+    </tr>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>Cooranbong</td>
+      <td class="positive"><i class="icon times"></i></td>
+      <td class="positive">Close contact</td>
+    </tr>
+    <tr>
+      <td>Port Stephens</td>
+      <td>Shoal Bay</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Shoal Bay cluster</td>
+    </tr>
+    <tr>
+      <td>Port Stephens</td>
+      <td>Shoal Bay</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Shoal Bay cluster</td>
+    </tr>
+    <tr>
+      <td>Maitland</td>
+      <td>Thornton</td>
+      <td class="positive"><i class="icon times"></i></td>
+      <td class="positive">Household contact</td>
+    </tr>
+    <tr>
+      <td>Newcastle</td>
+      <td>Elermore Vale</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="negative">Unlinked</td>
+    </tr>
+    <tr>
+      <td>Mid-Coast</td>
+      <td>Booral</td>
+      <td class="positive"><i class="icon times"></i></td>
+      <td class="negative">Unlinked</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>6 September</h3>
+<table class="ui striped compact celled unstackable table">
+  <thead>
+    <tr><th>LGA</th>
+    <th>Suburb</th>
+    <th>In community?</th>
+    <th>Link</th>
+  </tr></thead>
+  <tbody>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>Cardiff</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Worksite exposure</td>
+    </tr>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>Macquarie Hills</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="negative">Unlinked</td>
+    </tr>
+    <tr>
+      <td>Lake Macquarie</td>
+      <td>Toronto</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Family member</td>
+    </tr>
+    <tr>
+      <td>Port Stephens</td>
+      <td>Nelson Bay</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Shoal Bay cluster</td>
+    </tr>
+    <tr>
+      <td>Maitland</td>
+      <td>Chisolm</td>
+      <td class="negative"><i class="icon checkmark"></i></td>
+      <td class="positive">Workplace exposure</td>
+    </tr>
+  </tbody>
+</table>
+{% endblock %}
