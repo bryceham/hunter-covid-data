@@ -24,8 +24,13 @@
   <li><strong>1</strong> case is in ICU, this is unchanged from yesterday.</li>
 </ul>
 
-<h3>Case Details</h3>
-<table class="ui striped compact celled unstackable table">
+<div class="ui accordion">
+  <div class="title">
+    <i class="dropdown icon"></i>
+    Individual case details
+  </div>
+  <div class="content">
+<table class="transition hidden ui striped compact celled unstackable table">
   <thead>
     <tr><th>LGA</th>
     <th>Suburb</th>
@@ -101,11 +106,8 @@
     </tr>
   </tbody>
 </table>
-
-<a href="/cases/"><button class="ui right labeled icon button">
-  <i class="right arrow icon"></i>
-  More case data
-</button></a>
+  </div>
+</div>
 
 <h2>Hunter Delta Outbreak Overview</h2>
 <p><i>Data may include cases in New England where unable to seperate Hunter Valley from Hunter New England LHD data.</i></p>
@@ -118,7 +120,7 @@
   <tbody>
     <tr>
       <td>Total Cases since 5 Aug</td>
-      <td>253</td>
+      <td>250</td>
       <td class="negative">▴11</td>
     </tr>
     <tr>
@@ -143,6 +145,11 @@
     </tr>
   </tbody>
 </table>
+
+<a href="/cases/"><button class="ui right labeled icon button">
+  <i class="right arrow icon"></i>
+  More case data
+</button></a>
 
 <h2>Vaccination</h2>
 <p><i>Hunter Valley vaccination data is only released weekly.</i></p>
@@ -190,4 +197,18 @@
   <i class="right arrow icon"></i>
   More vaccination data
 </button></a>
+{% endblock %}
+
+<h2>Testing</h2>
+<p><i>Testing data is updated by laboratories in batches so daily figures are not final.</i></p>
+<div class="flourish-embed flourish-chart" data-src="visualisation/7198051"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+<a href="/testing/"><button class="ui right labeled icon button">
+  <i class="right arrow icon"></i>
+  More testing data
+</button></a>
+
+<script>
+        $('.ui.accordion').accordion();
+</script>
 {% endblock %}
