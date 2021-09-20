@@ -1,0 +1,31 @@
+{% extends "frlsim/base.html" %}
+
+{% block head %}
+<title>LGAs | Hunter COVID-19 Data</title>
+<meta property="og:title" content="LGAs | Hunter COVID-19 Data"/>
+<meta property="og:url" content="https://covid.bryce.eco/lgas/"/>
+{% endblock %}
+
+{% block hero %}
+{% endblock %}
+
+{% block content %}
+<div class="ui breadcrumb" style="margin-top:3em;">
+  <a class="section" href="/">Home</a>
+  <i class="right angle icon divider"></i>
+  <div class="active section">LGAs</div>
+</div>
+
+<h1>Local Government Area Breakdowns</h1>
+<p><i>Last updated: Monday 20 September, 2021 at 11:35</i></p>
+
+<h3>Cases</h3>
+<div class="flourish-embed flourish-map" data-src="visualisation/7291311"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+<h3>Testing</h3>
+<div class="flourish-embed flourish-map" data-src="visualisation/7304289"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+
+<h3>Vaccination</h3>
+<div class="flourish-embed flourish-map" data-src="visualisation/7291660"><script src="https://public.flourish.studio/resources/embed.js"></script></div>
+{% endblock %}
+

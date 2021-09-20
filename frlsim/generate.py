@@ -13,4 +13,4 @@ def generate(core):
 	core.render('cases/', 'frlsim/cases.html')
 	core.render('testing/', 'frlsim/testing.html')
 	core.render('vaccination/', 'frlsim/vaccination.html')
-	core.render('exposure-sites/', 'frlsim/exposure-sites.html')
+	core.render('lgas/', 'frlsim/lga.html')
