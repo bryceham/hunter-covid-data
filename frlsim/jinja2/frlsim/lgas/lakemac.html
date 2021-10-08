@@ -1,0 +1,82 @@
+{% extends "frlsim/base.html" %}
+
+{% block head %}
+<title>Lake Macquarie LGA | Hunter COVID-19 Data</title>
+<meta property="og:title" content="Lake Macquarie LGA | Hunter COVID-19 Data"/>
+<meta property="og:url" content="https://covid.bryce.eco/lgas/lakemac/"/>
+{% endblock %}
+
+{% block hero %}
+{% endblock %}
+
+{% block content %}
+<div class="ui breadcrumb" style="margin-top:3em;">
+  <a class="section" href="/">Home</a>
+  <i class="right angle icon divider"></i>
+  <a class="section" href="/lgas/">LGAs</a>
+  <i class="right angle icon divider"></i>
+  <div class="active section">Lake Macquarie</div>
+</div>
+
+<h1>Lake Macquarie LGA</h1>
+
+<h3>Cases</h3>
+
+<h3>Testing</h3>
+<canvas id="testing-chart"></canvas>
+
+<script>
+function makeChart(dataSpreadsheet) {
+  var dates = filteredData.map(function(d) {
+    return d.Date;
+  });
+  var lakeMacData = filteredData.map(function(d) {
+    return d.LakeMac;
+  });
+
+  var chart = new Chart('testing-chart', {
+    type: "line",
+    options: {
+      maintainAspectRatio: true,
+      legend: {
+        display: true
+      },
+      title: {
+        display: true,
+        text: 'Daily COVID-19 tests in Lake Macquarie'
+      },
+      tooltips: {
+        mode: 'index'
+      }
+    },
+    data: {
+      labels: dates,
+      datasets: [
+        {
+          data: lakeMacData,
+          label: "Tests",
+          fill: false,
+          lineTension: 0.1,
+          borderColor: "blue", // The main line color
+          borderCapStyle: 'square',
+          borderDash: [], // try [5, 15] for instance
+          borderDashOffset: 0.0,
+          borderJoinStyle: 'miter',
+          pointHoverRadius: 8,
+          pointHoverBackgroundColor: "blue",
+          pointHoverBorderColor: "blue",
+          pointHoverBorderWidth: 2,
+          pointRadius: 0
+        }
+      ]
+    }
+  });
+}
+
+// Request data using D3
+d3
+  .csv("https://covid.bryce.eco/date/testing.csv")
+  .then(makeChart);
+  </script>
+
+{% endblock %}
