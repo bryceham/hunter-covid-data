@@ -23,6 +23,7 @@
 <h3>Cases</h3>
 
 <h3>Testing</h3>
+<p>7-day moving average of daily COVID-19 tests in Lake Macquarie LGA</p>
 <canvas id="testing-chart"></canvas>
 
 <script>
@@ -39,11 +40,11 @@ function makeChart(dataSpreadsheet) {
     options: {
       maintainAspectRatio: true,
       legend: {
-        display: true
+        display: false,
+        position: 'bottom'
       },
       title: {
-        display: true,
-        text: 'Daily COVID-19 tests in Lake Macquarie'
+        display: false
       },
       tooltips: {
         mode: 'index'
