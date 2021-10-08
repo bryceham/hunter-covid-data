@@ -26,6 +26,9 @@
 <p>7-day moving average of daily COVID-19 tests in Lake Macquarie LGA</p>
 <canvas id="testing-chart"></canvas>
 
+<p>7-day moving average of daily COVID-19 tests per 1,000 population in Lake Macquarie LGA</p>
+<canvas id="adjusted-testing-chart"></canvas>
+
 <script>
 function makeChart(dataSpreadsheet) {
   var dates = dataSpreadsheet.map(function(d) {
@@ -35,7 +38,7 @@ function makeChart(dataSpreadsheet) {
     return d.LakeMac;
   });
 
-  var chart = new Chart('testing-chart', {
+  var testingChart = new Chart('testing-chart', {
     type: "line",
     options: {
       maintainAspectRatio: true,
@@ -73,11 +76,81 @@ function makeChart(dataSpreadsheet) {
     }
   });
 }
+    
+function makeAdjustedTestingChart(dataSpreadsheet) {
+  var dates = dataSpreadsheet.map(function(d) {
+    return d.Date;
+  });
+  var lakeMacData = dataSpreadsheet.map(function(d) {
+    return d.LakeMac;
+  });
+  var hunterData = dataSpreadsheet.map(function(d) {
+    return d.Hunter;
+  });
+
+  var testingChart = new Chart('adjusted-testing-chart', {
+    type: "line",
+    options: {
+      maintainAspectRatio: true,
+      legend: {
+        display: true,
+        position: 'bottom'
+      },
+      title: {
+        display: false
+      },
+      tooltips: {
+        mode: 'index'
+      }
+    },
+    data: {
+      labels: dates,
+      datasets: [
+        {
+          data: lakeMacData,
+          label: "Lake Macquarie",
+          fill: false,
+          lineTension: 0.1,
+          borderColor: "blue", // The main line color
+          borderCapStyle: 'square',
+          borderDash: [], // try [5, 15] for instance
+          borderDashOffset: 0.0,
+          borderJoinStyle: 'miter',
+          pointHoverRadius: 8,
+          pointHoverBackgroundColor: "blue",
+          pointHoverBorderColor: "blue",
+          pointHoverBorderWidth: 2,
+          pointRadius: 0
+        },
+        {
+          data: hunterData,
+          label: "Hunter Average",
+          fill: false,
+          lineTension: 0.1,
+          borderColor: "grey", // The main line color
+          borderCapStyle: 'square',
+          borderDash: [5,15], // try [5, 15] for instance
+          borderDashOffset: 0.0,
+          borderJoinStyle: 'miter',
+          pointHoverRadius: 8,
+          pointHoverBackgroundColor: "grey",
+          pointHoverBorderColor: "grey",
+          pointHoverBorderWidth: 2,
+          pointRadius: 0
+        }
+      ]
+    }
+  });
+}
 
 // Request data using D3
 d3
   .csv("https://covid.bryce.eco/data/testing.csv")
   .then(makeChart);
+
+d3
+  .csv("https://covid.bryce.eco/data/adjustedTesting.csv")
+  .then(makeAdjustedTestingChart);
   </script>
 
 {% endblock %}
