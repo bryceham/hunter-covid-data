@@ -18,4 +18,4 @@ def generate(core):
     
     # LGAs
     
-    core.render('lgas/lakemac/', 'frlsim/lgas/lakemac.html')
+	core.render('lgas/lakemac/', 'frlsim/lgas/lakemac.html')
