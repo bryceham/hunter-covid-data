@@ -27,10 +27,10 @@
 
 <script>
 function makeChart(dataSpreadsheet) {
-  var dates = filteredData.map(function(d) {
+  var dates = dataSpreadsheet.map(function(d) {
     return d.Date;
   });
-  var lakeMacData = filteredData.map(function(d) {
+  var lakeMacData = dataSpreadsheet.map(function(d) {
     return d.LakeMac;
   });
 
