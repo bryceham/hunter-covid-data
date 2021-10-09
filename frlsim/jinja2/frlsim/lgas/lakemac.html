@@ -24,7 +24,6 @@
 <p><i>Case data by LGA only available from 9 August onwards.</i></p>
 <canvas id="cases-chart"></canvas>
 
-
 <h2>Testing</h2>
 <h4>7-day moving average of daily COVID-19 tests in Lake Macquarie LGA</p>
 <canvas id="testing-chart"></canvas>
@@ -172,6 +171,7 @@ function makeCasesChart(dataSpreadsheet) {
   });
 
   var casesChart = new Chart('cases-chart', {
+    type: 'bar',
     options: {
       maintainAspectRatio: true,
       legend: {
@@ -201,8 +201,7 @@ function makeCasesChart(dataSpreadsheet) {
       labels: dates,
       datasets: [
         {
-          data: lakeMacData,
-          type: 'bar',
+          data: lakeMacData
           label: "New cases",
           fill: false,
           lineTension: 0.1,
