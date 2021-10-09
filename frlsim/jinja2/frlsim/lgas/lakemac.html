@@ -192,8 +192,11 @@ function makeCasesChart(dataSpreadsheet) {
                 title: {
                     display: true,
                     text: 'New cases'
+                },
+                ticks: {
+                    beginAtZero: true,
+                    maxTicksLimit: 7
                 }
-               
             },
             {
                 id: 'yRight',
@@ -202,6 +205,10 @@ function makeCasesChart(dataSpreadsheet) {
                 title: {
                     display: true,
                     text: 'Total cases'
+                },
+                ticks: {
+                    beginAtZero: true,
+                    maxTicksLimit: 7
                 }
             }]
         }
@@ -212,18 +219,7 @@ function makeCasesChart(dataSpreadsheet) {
         {
           data: lakeMacData,
           label: "New cases",
-          fill: false,
-          lineTension: 0.1,
-          borderColor: "blue", // The main line color
-          borderCapStyle: 'square',
-          borderDash: [], // try [5, 15] for instance
-          borderDashOffset: 0.0,
-          borderJoinStyle: 'miter',
-          pointHoverRadius: 8,
-          pointHoverBackgroundColor: "blue",
-          pointHoverBorderColor: "blue",
-          pointHoverBorderWidth: 2,
-          pointRadius: 0,
+          backgroundColor: "blue",
           yAxisID: 'yLeft'
         },
         {
