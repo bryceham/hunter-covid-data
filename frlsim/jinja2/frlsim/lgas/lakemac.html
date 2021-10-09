@@ -189,6 +189,7 @@ function makeCasesChart(dataSpreadsheet) {
                 type: 'linear',
                 position: 'left',
                 title: {
+                    display: true,
                     text: 'New cases'
                 }
                
@@ -197,6 +198,7 @@ function makeCasesChart(dataSpreadsheet) {
                 type: 'linear',
                 position: 'right',
                 title: {
+                    display: true,
                     text: 'Total cases'
                 }
             }
@@ -220,7 +222,7 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBorderColor: "blue",
           pointHoverBorderWidth: 2,
           pointRadius: 0,
-          yAxisID: 'yLeft'
+          yAxisID: yLeft
         },
         {
           data: sumData,
@@ -238,7 +240,7 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBorderColor: "red",
           pointHoverBorderWidth: 2,
           pointRadius: 0,
-          yAxisID: 'yRight'
+          yAxisID: yRight
         }
       ]
     }
