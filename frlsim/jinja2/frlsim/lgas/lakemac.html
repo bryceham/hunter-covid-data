@@ -171,7 +171,7 @@ function makeCasesChart(dataSpreadsheet) {
     return d.LakeMacSum;
   });
 
-  var testingChart = new Chart('cases-chart', {
+  var casesChart = new Chart('cases-chart', {
     options: {
       maintainAspectRatio: true,
       legend: {
@@ -185,12 +185,17 @@ function makeCasesChart(dataSpreadsheet) {
         mode: 'index'
       },
       scales: {
-        x: {
-            ticks: {
-                maxTicksLimit: 10
+            'left-y-axis': {
+                type: 'linear',
+                position: 'left',
+                text: 'New cases'
+            },
+            'right-y-axis': {
+                type: 'linear',
+                position: 'right',
+                text: 'Total cases'
             }
         }
-      }
     },
     data: {
       labels: dates,
@@ -210,7 +215,8 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBackgroundColor: "blue",
           pointHoverBorderColor: "blue",
           pointHoverBorderWidth: 2,
-          pointRadius: 0
+          pointRadius: 0,
+          yAxisID: 'left-y-axis'
         },
         {
           data: sumData,
@@ -227,7 +233,8 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBackgroundColor: "red",
           pointHoverBorderColor: "red",
           pointHoverBorderWidth: 2,
-          pointRadius: 0
+          pointRadius: 0,
+          yAxisID: 'right-y-axis'
         }
       ]
     }
