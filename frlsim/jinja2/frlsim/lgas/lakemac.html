@@ -195,7 +195,7 @@ function makeCasesChart(dataSpreadsheet) {
                 },
                 ticks: {
                     beginAtZero: true,
-                    maxTicksLimit: 7
+                    maxTicksLimit: 9
                 }
             },
             {
@@ -208,7 +208,10 @@ function makeCasesChart(dataSpreadsheet) {
                 },
                 ticks: {
                     beginAtZero: true,
-                    maxTicksLimit: 7
+                    maxTicksLimit: 9
+                },
+                gridLines: {
+                    drawOnChartArea	: false,
                 }
             }]
         }
@@ -216,12 +219,6 @@ function makeCasesChart(dataSpreadsheet) {
     data: {
       labels: dates,
       datasets: [
-        {
-          data: lakeMacData,
-          label: "New cases",
-          backgroundColor: "blue",
-          yAxisID: 'yLeft'
-        },
         {
           data: sumData,
           type: 'line',
@@ -237,8 +234,14 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBackgroundColor: "red",
           pointHoverBorderColor: "red",
           pointHoverBorderWidth: 2,
-          pointRadius: 0,
+          pointRadius: 2,
           yAxisID: 'yRight'
+        },
+        {
+          data: lakeMacData,
+          label: "New cases",
+          backgroundColor: "blue",
+          yAxisID: 'yLeft'
         }
       ]
     }
