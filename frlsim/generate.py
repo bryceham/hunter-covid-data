@@ -18,5 +18,13 @@ def generate(core):
     
     # LGAs
     
-	core.render('lgas/lakemac/', 'frlsim/lgas/lakemac.html')
+	core.render('lgas/lakemacquarie/', 'frlsim/lgas/lakemac.html')
 	core.render('lgas/newcastle/', 'frlsim/lgas/newcastle.html')
+	core.render('lgas/midcoast/', 'frlsim/lgas/midcoast.html')
+	core.render('lgas/maitland/', 'frlsim/lgas/maitland.html')
+	core.render('lgas/portstephens/', 'frlsim/lgas/portstephens.html')
+	core.render('lgas/cessnock/', 'frlsim/lgas/cessnock.html')
+	core.render('lgas/singleton/', 'frlsim/lgas/singleton.html')
+	core.render('lgas/muswellbrook/', 'frlsim/lgas/muswellbrook.html')
+	core.render('lgas/upperhunter/', 'frlsim/lgas/upperhunter.html')
+	core.render('lgas/dungog/', 'frlsim/lgas/dungog.html')
