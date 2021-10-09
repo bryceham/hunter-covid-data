@@ -19,16 +19,17 @@
 </div>
 
 <h1>Lake Macquarie LGA</h1>
+<p><strong>Population:</strong> 208,858</p>
 
 <h2>Cases</h2>
 <p><i>Case data by LGA only available from 9 August onwards.</i></p>
 <canvas id="case-chart"></canvas>
 
 <h2>Testing</h2>
-<h4>7-day moving average of daily COVID-19 tests in Lake Macquarie LGA</p>
+<h4>7-day moving average of daily COVID-19 tests</p>
 <canvas id="testing-chart"></canvas>
 
-<h4>7-day moving average of daily COVID-19 tests per 1,000 population in Lake Macquarie LGA</h4>
+<h4>7-day moving average of daily COVID-19 tests per 1,000 population</h4>
 <canvas id="adjusted-testing-chart"></canvas>
 
 <script>
@@ -230,6 +231,7 @@ function makeCasesChart(dataSpreadsheet) {
           borderDash: [0,0], // try [5, 15] for instance
           borderDashOffset: 0.0,
           borderJoinStyle: 'miter',
+          borderWidth: 2,
           pointHoverRadius: 8,
           pointHoverBackgroundColor: "red",
           pointHoverBorderColor: "red",
