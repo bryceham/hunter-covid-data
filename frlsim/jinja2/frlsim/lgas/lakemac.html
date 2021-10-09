@@ -185,7 +185,8 @@ function makeCasesChart(dataSpreadsheet) {
         mode: 'index'
       },
       scales: {
-            'yLeft': {
+            yAxes: [{
+                id: 'yLeft',
                 type: 'linear',
                 position: 'left',
                 title: {
@@ -194,14 +195,15 @@ function makeCasesChart(dataSpreadsheet) {
                 }
                
             },
-            'yRight': {
+            {
+                id: 'yRight',
                 type: 'linear',
                 position: 'right',
                 title: {
                     display: true,
                     text: 'Total cases'
                 }
-            }
+            }]
         }
     },
     data: {
