@@ -185,7 +185,7 @@ function makeCasesChart(dataSpreadsheet) {
         mode: 'index'
       },
       scales: {
-            yLeft: {
+            'yLeft': {
                 type: 'linear',
                 position: 'left',
                 title: {
@@ -194,7 +194,7 @@ function makeCasesChart(dataSpreadsheet) {
                 }
                
             },
-            yRight: {
+            'yRight': {
                 type: 'linear',
                 position: 'right',
                 title: {
@@ -222,7 +222,7 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBorderColor: "blue",
           pointHoverBorderWidth: 2,
           pointRadius: 0,
-          yAxisID: yLeft
+          yAxisID: 'yLeft'
         },
         {
           data: sumData,
@@ -240,7 +240,7 @@ function makeCasesChart(dataSpreadsheet) {
           pointHoverBorderColor: "red",
           pointHoverBorderWidth: 2,
           pointRadius: 0,
-          yAxisID: yRight
+          yAxisID: 'yRight'
         }
       ]
     }
